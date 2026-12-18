@@ -74,6 +74,5 @@
 - **Библиотеки на C++** — [планировщик задач](https://github.com/lovez-hub/task-scheduler) с графом зависимостей, контейнер [Unrolled List](https://github.com/lovez-hub/unrolled-list) и [адаптеры для обработки данных](https://github.com/lovez-hub/data-pipelines).
 - **Машинное обучение** — [перцептрон на NumPy](https://github.com/lovez-hub/steam-mlp) для классификации игр Steam и [генерация спрайтов](https://github.com/lovez-hub/sprite-generation) с помощью VAE и DCGAN на PyTorch.
 - [Larn](https://github.com/lovez-hub/larn) и [Ceramic](https://github.com/lovez-hub/ceramic-catalog) — планировщик задач и каталог керамики на React и TypeScript.
-- [Geometric Lib](https://github.com/lovez-hub/geometric_lib/tree/feat/tests) — добавил проверку аргументов, тесты на pytest и запуск проверок в GitHub Actions.
 
 [Все репозитории →](https://github.com/lovez-hub?tab=repositories)
