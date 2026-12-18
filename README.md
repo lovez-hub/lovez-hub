@@ -1,0 +1,81 @@
+<h3 align="left">Максим Горло · Backend Developer | Go / Python</h3>
+
+**Telegram** [@jhornes](https://t.me/jhornes) · **Email** [gorlomak@gmail.com](mailto:gorlomak@gmail.com)
+
+## Обо мне
+
+Учусь в **ИТМО** на направлении «Разработка программного обеспечения». Пишу сервисы на **Go и Python**. В 2026 году с командой **gigos** вышел в финал **AlfaHack** от Альфа-Банка.
+
+В **UnityApps** разрабатывал iOS-приложения и их серверную часть. В Persik AI настроил доступ к диалогам через PostgreSQL RLS и привязал начисление внутренней валюты к ID транзакции. Так повторная доставка вебхука не приводит к двойному начислению.
+
+## Технологический стек
+
+<p>
+  <img alt="Go" src="https://img.shields.io/badge/Go-007D9C?logo=go&amp;logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007F73?logo=fastapi&amp;logoColor=white">
+  <img alt="gRPC" src="https://img.shields.io/badge/gRPC-244C5A">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&amp;logoColor=white">
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-276C3A?logo=mongodb&amp;logoColor=white">
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-B9261C?logo=redis&amp;logoColor=white">
+  <img alt="Kafka" src="https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&amp;logoColor=white">
+  <img alt="ClickHouse" src="https://img.shields.io/badge/ClickHouse-292929?logo=clickhouse&amp;logoColor=FFCC01">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-0969C3?logo=docker&amp;logoColor=white">
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&amp;logoColor=white">
+</p>
+
+## Проекты
+
+### [ShelfFlow](https://github.com/lovez-hub/shelfFlow) · Приёмка товаров
+
+Сотрудник магазина может заполнить форму без сети. Когда связь вернётся, сервер проверит ответы по той версии формы, которую видел сотрудник, даже если менеджер успел изменить поля.
+
+Добавил составные индексы в PostgreSQL. В [локальном тесте](https://github.com/lovez-hub/shelfFlow/blob/main/docs/performance/README.md) на 100 000 записей с 10 одновременными читателями p95 загрузки первой страницы журнала магазина снизился **со 105,5 до 2,8 мс**.
+
+`Go` · `Python` · `FastAPI` · `MongoDB` · `PostgreSQL`
+
+### [Prosvet](https://github.com/lovez-hub/booking-service) · Бронирование переговорных
+
+Защитил слоты от двойного бронирования частичным уникальным индексом PostgreSQL. Настроил отправку событий в Kafka через transactional outbox. В [интеграционном тесте](https://github.com/lovez-hub/booking-service/blob/main/services/booking/e2e/idempotency_test.go#L25-L39) восемь одновременных запросов с одним ключом создают одну бронь и одно событие.
+
+`Go` · `PostgreSQL` · `Redis` · `Kafka` · `ClickHouse`
+
+## Хакатоны
+
+### [Smart Credit](https://github.com/alfabank-hackathon-2026/smart-credit) · Финал AlfaHack 2026
+
+В проекте по кредитованию малого бизнеса написал на Go [сервис аутентификации](https://github.com/alfabank-hackathon-2026/smart-credit/tree/main/services/auth) для клиента, агента и банка. Доработал [помощника на Python](https://github.com/alfabank-hackathon-2026/smart-credit/tree/main/ml/assistant), который берёт сумму, ставку и срок из предложения банка.
+
+[Исправил обработчик Kafka](https://github.com/alfabank-hackathon-2026/smart-credit/commit/4e9597d97bfab9879895002289d9e1d7c6fa6e01), который зацикливался на устаревшем событии и мешал читать следующие сообщения. Добавил интеграционный тест на этот случай.
+
+`Go` · `Python` · `gRPC` · `JWT` · `PostgreSQL` · `Kafka`
+
+### [Поиск цен на маркетплейсах](https://github.com/crustaceano/NullPointerMarketSearchLine) · TenderHack 2026
+
+С командой сделали [параллельный поиск](https://github.com/crustaceano/NullPointerMarketSearchLine/blob/main/backend/internal/handlers/search.go#L59) по Ozon, Wildberries и Яндекс Маркету. Если одна площадка не отвечает, покупатель всё равно видит предложения остальных.
+
+`Go` · `net/http` · `goquery` · `context`
+
+### [Flow Note](https://github.com/SIniutin/flow-note/tree/dev/services/api-gateway) · Хакатон МТС
+
+Работал над API Gateway для совместного редактора документов. Шлюз проверяет JWT и направляет REST-запросы к gRPC-сервисам. [Исправил проверку доступа](https://github.com/SIniutin/flow-note/commit/eda25da9da7eedf8cca125f3d087cbbeb45dc6a5) для маршрутов с параметрами `pageId` и `page_id`.
+
+`Go` · `gRPC` · `Protobuf` · `REST` · `JWT` · `Redis`
+
+## Мобильные приложения
+
+- [Prism](https://github.com/lovez-hub/prism_app) — iOS-демо на Flutter и BLoC. Реализовал отмену генерации и дневной лимит. Генерация изображений и подписка работают в деморежиме.
+- **AI Music Generator** — в командном проекте подготовил контракт OpenAPI, каркас API на Go и фоновый обработчик задач.
+- **Kinora AI и AI Music** — в UnityApps написал прокси на Firebase Cloud Functions для Kinora AI и подключил подписки через RevenueCat в AI Music.
+
+## Учебные проекты
+
+- **Автосалон** — сервисы заказов и склада на Java и Spring Boot. Обмен событиями через Kafka, запросы к складу по gRPC.
+- **ООП на C#** — пять проектов, включая файловый менеджер и API банкомата на ASP.NET Core.
+- **ITMOScript** — интерпретатор на C++ с функциями, списками и вложенными областями видимости.
+- **Библиотеки на C++** — планировщик задач с графом зависимостей, контейнер Unrolled List и адаптеры для обработки данных.
+- **Машинное обучение** — перцептрон на NumPy для классификации игр Steam и генерация спрайтов с помощью VAE и DCGAN на PyTorch.
+- **Larn и Ceramic** — планировщик задач и каталог керамики на React и TypeScript.
+- [Geometric Lib](https://github.com/lovez-hub/geometric_lib/tree/feat/tests) — добавил проверку аргументов, тесты на pytest и запуск проверок в GitHub Actions.
+
+[Все репозитории →](https://github.com/lovez-hub?tab=repositories)
