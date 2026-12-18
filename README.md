@@ -68,6 +68,8 @@
 
 ## Учебные проекты
 
+- [GitFame](https://github.com/lovez-hub/gitfame) — утилита на Go для подсчёта строк, коммитов и файлов по авторам в выбранной версии репозитория.
+- [DistBuild](https://github.com/lovez-hub/distbuild) — система распределённой сборки на Go. Координатор планирует задачи с учётом зависимостей, воркеры обмениваются артефактами по HTTP.
 - [Car Dealership](https://github.com/lovez-hub/car-dealership) — сервисы заказов и склада на Java и Spring Boot. Обмен событиями через Kafka, запросы к складу по gRPC.
 - [C# OOP](https://github.com/lovez-hub/itmo-oop) — пять проектов, включая файловый менеджер и API банкомата на ASP.NET Core.
 - [ITMOScript](https://github.com/lovez-hub/itmoscript) — интерпретатор на C++ с функциями, списками и вложенными областями видимости.
