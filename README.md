@@ -48,7 +48,7 @@
 
 `Go` · `Python` · `gRPC` · `JWT` · `PostgreSQL` · `Kafka`
 
-### [Поиск цен на маркетплейсах](https://github.com/crustaceano/NullPointerMarketSearchLine) · TenderHack 2026
+### [Marketplace Price Search](https://github.com/crustaceano/NullPointerMarketSearchLine) · TenderHack 2026
 
 С командой сделали [параллельный поиск](https://github.com/crustaceano/NullPointerMarketSearchLine/blob/main/backend/internal/handlers/search.go#L59) по Ozon, Wildberries и Яндекс Маркету. Если одна площадка не отвечает, покупатель всё равно видит предложения остальных.
 
@@ -68,11 +68,11 @@
 
 ## Учебные проекты
 
-- [Автосалон](https://github.com/lovez-hub/car-dealership) — сервисы заказов и склада на Java и Spring Boot. Обмен событиями через Kafka, запросы к складу по gRPC.
-- [ООП на C#](https://github.com/lovez-hub/itmo-oop) — пять проектов, включая файловый менеджер и API банкомата на ASP.NET Core.
+- [Car Dealership](https://github.com/lovez-hub/car-dealership) — сервисы заказов и склада на Java и Spring Boot. Обмен событиями через Kafka, запросы к складу по gRPC.
+- [C# OOP](https://github.com/lovez-hub/itmo-oop) — пять проектов, включая файловый менеджер и API банкомата на ASP.NET Core.
 - [ITMOScript](https://github.com/lovez-hub/itmoscript) — интерпретатор на C++ с функциями, списками и вложенными областями видимости.
-- **Библиотеки на C++** — [планировщик задач](https://github.com/lovez-hub/task-scheduler) с графом зависимостей, контейнер [Unrolled List](https://github.com/lovez-hub/unrolled-list) и [адаптеры для обработки данных](https://github.com/lovez-hub/data-pipelines).
-- **Машинное обучение** — [перцептрон на NumPy](https://github.com/lovez-hub/steam-mlp) для классификации игр Steam и [генерация спрайтов](https://github.com/lovez-hub/sprite-generation) с помощью VAE и DCGAN на PyTorch.
+- **C++ Libraries** — [Task Scheduler](https://github.com/lovez-hub/task-scheduler) для вычислений с графом зависимостей, контейнер [Unrolled List](https://github.com/lovez-hub/unrolled-list) и [Data Pipelines](https://github.com/lovez-hub/data-pipelines) для обработки данных.
+- **Machine Learning** — в [Steam MLP](https://github.com/lovez-hub/steam-mlp) реализовал перцептрон на NumPy для классификации игр Steam. В [Sprite Generation](https://github.com/lovez-hub/sprite-generation) обучил VAE и DCGAN на PyTorch генерировать спрайты.
 - [Larn](https://github.com/lovez-hub/larn) и [Ceramic](https://github.com/lovez-hub/ceramic-catalog) — планировщик задач и каталог керамики на React и TypeScript.
 
 [Все репозитории →](https://github.com/lovez-hub?tab=repositories)
