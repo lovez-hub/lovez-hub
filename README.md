@@ -1,4 +1,4 @@
-<h3 align="left">Максим Горло · Backend Developer | Go / Python</h3>
+<h3 align="left">· Backend Developer | Go / Python</h3>
 
 **Telegram** [@jhornes](https://t.me/jhornes) · **Email** [gorlomak@gmail.com](mailto:gorlomak@gmail.com)
 
