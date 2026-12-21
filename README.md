@@ -1,6 +1,6 @@
 <h3 align="left">· Backend Developer | Go / Python</h3>
 
-**Telegram** [@jhornes](https://t.me/jhornes) · **Email** [gorlomak@gmail.com](mailto:gorlomak@gmail.com)
+**Telegram** [@jhornes](https://t.me/jhornes) · **Email** [gorlomak@gmail.com](mailto:gorlomak@gmail.com) · **Сайт** [lovez-hub.github.io](https://lovez-hub.github.io/ru/)
 
 ## Обо мне
 
@@ -24,7 +24,7 @@
 
 ## Проекты
 
-### [ShelfFlow](https://github.com/lovez-hub/shelfFlow) · Приёмка товаров
+### [ShelfFlow](https://github.com/lovez-hub/shelfFlow) · Приёмка товаров · [Демо с главами](https://lovez-hub.github.io/projects/shelfflow/)
 
 Сотрудник магазина может заполнить форму без сети. Когда связь вернётся, сервер проверит ответы по той версии формы, которую видел сотрудник, даже если менеджер успел изменить поля.
 
@@ -42,21 +42,23 @@
 
 ### [Smart Credit](https://github.com/alfabank-hackathon-2026/smart-credit) · Финал AlfaHack 2026
 
-В проекте по кредитованию малого бизнеса написал на Go [сервис аутентификации](https://github.com/alfabank-hackathon-2026/smart-credit/tree/main/services/auth) для клиента, агента и банка. Доработал [помощника на Python](https://github.com/alfabank-hackathon-2026/smart-credit/tree/main/ml/assistant), который берёт сумму, ставку и срок из предложения банка.
+Вместе с коллегой спроектировал [сервис аутентификации на Go](https://github.com/alfabank-hackathon-2026/smart-credit/tree/main/services/auth) с JWT и отзывом сессий в PostgreSQL. [Настроил лимит попыток входа для каждого клиента за прокси](https://github.com/alfabank-hackathon-2026/smart-credit/commit/a9ff84e758baef0dd4208f81fae5811cdf49e8c9) и [ограничил частоту обновления JWKS при неизвестном `kid`](https://github.com/alfabank-hackathon-2026/smart-credit/commit/4f8e64a301a695955e1c331ece36a24d79aadd1e).
 
-[Исправил обработчик Kafka](https://github.com/alfabank-hackathon-2026/smart-credit/commit/4e9597d97bfab9879895002289d9e1d7c6fa6e01), который зацикливался на устаревшем событии и мешал читать следующие сообщения. Добавил интеграционный тест на этот случай.
+Доработал [ИИ-помощника на Python](https://github.com/alfabank-hackathon-2026/smart-credit/tree/main/ml/assistant). Сумму, ставку и срок кредита для бизнеса он берёт из предложения банка.
+
+[Исправил обработчик Kafka](https://github.com/alfabank-hackathon-2026/smart-credit/commit/4e9597d97bfab9879895002289d9e1d7c6fa6e01), который зацикливался на устаревшем событии и мешал читать следующие сообщения. Добавил [интеграционный тест](https://github.com/alfabank-hackathon-2026/smart-credit/blob/main/services/client-service/internal/origination/counteroffer_kafka_integration_test.go) на этот случай.
 
 `Go` · `Python` · `gRPC` · `JWT` · `PostgreSQL` · `Kafka`
 
 ### [Marketplace Price Search](https://github.com/crustaceano/NullPointerMarketSearchLine) · TenderHack 2026
 
-С командой сделали [параллельный поиск](https://github.com/crustaceano/NullPointerMarketSearchLine/blob/main/backend/internal/handlers/search.go#L59) по Ozon, Wildberries и Яндекс Маркету. Если одна площадка не отвечает, покупатель всё равно видит предложения остальных.
+С командой сделали [параллельный поиск](https://github.com/crustaceano/NullPointerMarketSearchLine/blob/main/backend/internal/handlers/search.go#L59) по Ozon, Wildberries и Яндекс Маркету. Если одна площадка не отвечает, покупатель всё равно видит предложения остальных. В [скрипт запуска](https://github.com/crustaceano/NullPointerMarketSearchLine/commit/540a7f069392f5f1eb3676dc496594e5c9606150) добавил создание виртуального окружения Python и установку зависимостей.
 
 `Go` · `net/http` · `goquery` · `context`
 
-### [Flow Note](https://github.com/SIniutin/flow-note/tree/dev/services/api-gateway) · Хакатон МТС
+### [Flow Note / WikiLive](https://github.com/SIniutin/flow-note/tree/dev/services/api-gateway) · МТС True Tech Hack 2026
 
-Работал над API Gateway для совместного редактора документов. Шлюз проверяет JWT и направляет REST-запросы к gRPC-сервисам. [Исправил проверку доступа](https://github.com/SIniutin/flow-note/commit/eda25da9da7eedf8cca125f3d087cbbeb45dc6a5) для маршрутов с параметрами `pageId` и `page_id`.
+Доработал API Gateway на Go для совместного редактора документов. Шлюз проверяет JWT и направляет REST-запросы к gRPC-сервисам. [Исправил проверку доступа](https://github.com/SIniutin/flow-note/commit/eda25da9da7eedf8cca125f3d087cbbeb45dc6a5) для маршрутов с параметрами `pageId` и `page_id`.
 
 `Go` · `gRPC` · `Protobuf` · `REST` · `JWT` · `Redis`
 
