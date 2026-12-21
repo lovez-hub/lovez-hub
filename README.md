@@ -63,8 +63,6 @@
 ## Мобильные приложения
 
 - [Prism](https://github.com/lovez-hub/prism_app) — iOS-демо на Flutter и BLoC. Реализовал отмену генерации и дневной лимит. Генерация изображений и подписка работают в деморежиме.
-- **AI Music Generator** — в командном проекте подготовил контракт OpenAPI, каркас API на Go и фоновый обработчик задач.
-- **Kinora AI и AI Music** — в UnityApps написал прокси на Firebase Cloud Functions для Kinora AI и подключил подписки через RevenueCat в AI Music.
 
 ## Учебные проекты
 
