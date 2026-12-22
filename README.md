@@ -17,12 +17,21 @@
   <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-276C3A?logo=mongodb&amp;logoColor=white">
   <img alt="Redis" src="https://img.shields.io/badge/Redis-B9261C?logo=redis&amp;logoColor=white">
   <img alt="Kafka" src="https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&amp;logoColor=white">
+  <img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-C54100?logo=rabbitmq&amp;logoColor=white">
   <img alt="ClickHouse" src="https://img.shields.io/badge/ClickHouse-292929?logo=clickhouse&amp;logoColor=FFCC01">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-0969C3?logo=docker&amp;logoColor=white">
   <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&amp;logoColor=white">
 </p>
 
 ## Проекты
+
+### [TxDiff](https://github.com/lovez-hub/txDiff) · Сверка транзакций
+
+Сервис сверяет заказы, платежи, банковскую выписку и начисления кредитов. В [тестовом отчёте](https://lovez-hub.github.io/ru/#txdiff-project) итог за день сошёлся, хотя по заказу `A-41` начислили **200 кредитов вместо 100**, а по `B-42` не начислили ни одного.
+
+Вынес импорт CSV в Celery. В [интеграционном тесте](https://github.com/lovez-hub/txDiff/blob/main/tests/jobs/test_delivery.py#L24-L57) RabbitMQ дважды доставил одно задание. Условный `UPDATE` в PostgreSQL позволил только одному воркеру начать импорт.
+
+`Python` · `FastAPI` · `PostgreSQL` · `Celery` · `RabbitMQ`
 
 ### [ShelfFlow](https://github.com/lovez-hub/shelfFlow) · Приёмка товаров · [Демо с главами](https://lovez-hub.github.io/projects/shelfflow/)
 
